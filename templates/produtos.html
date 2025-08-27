@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Nossas Cestas</title>
+</head>
+<body>
+    <h1>Cestas Disponíveis</h1>
+    <ul>
+        {% for cesta in cestas %}
+            <li>
+                <strong>{{ cesta.nome }}</strong> R$ {{ "%.2f"|format(cesta.preco)}}<br>
+                {{ cesta.descricao }}<br>
+                <a href="https://wa.me/5599999999999?text=Quero%20a%20{{ cesta.nome }}">Pedir pelo WhatsApp</a>
+            </li>
+        {% endfor %}
+    </ul>
+    <a href="/">Voltar</a>    
+</body>
+</html>
